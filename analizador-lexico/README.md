@@ -1,6 +1,6 @@
 # MiniPy — Analizador Léxico
 
-MiniPy es un lenguaje pequeño con sintaxis tipo Python (bloques por sangría, sin llaves ni `;` obligatorios), pensado para aprender cómo funciona un compilador. Este repositorio contiene su **analizador léxico**: lee un programa `.mpy` y produce la lista de tokens, o la lista de errores léxicos con línea y columna.
+MiniPy es un lenguaje pequeño con sintaxis tipo Python, pensado para aprender cómo funciona un compilador. Este repositorio contiene su **analizador léxico**: lee un programa `.mpy` y produce la lista de tokens, o la lista de errores léxicos con línea y columna.
 
 ## Información del Curso
 - **Materia:** Programación de Sistemas de Base I
