@@ -13,7 +13,7 @@ MiniPy es un lenguaje pequeño con sintaxis tipo Python, pensado para aprender c
 | Nombre | Matrícula |
 |---|---|
 | Teran Ramirez Leonardo Alonso | 2223330200 |
-| Rocha Coronado Carlos Julian | |
+| Rocha Coronado Carlos Julian | 2193271021 |
 | Rosales Pereles Denisse Ariadna | |
 | Reyes Alejo Emiliano | |
 
